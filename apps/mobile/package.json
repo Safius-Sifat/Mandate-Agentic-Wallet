@@ -39,7 +39,7 @@
     "viem": "2.38.5",
     "zod": "3.25.76",
     "expo-file-system": "~19.0.24",
-    "expo-sharing": "~14.0.8"
+    "expo-sharing": "~58.0.24"
   },
   "devDependencies": {
     "@types/react": "19.1.10",
